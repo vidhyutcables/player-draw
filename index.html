@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CricDraw - Event Card Selector</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@400;500;600;700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['Teko', 'sans-serif'],
+              body: ['Roboto', 'sans-serif'],
+            },
+            colors: {
+              cricket: {
+                dark: '#022c22',    /* Very dark green for backgrounds */
+                green: '#10b981',   /* Emerald 500 for UI accents */
+                gold: '#fbbf24',    /* Amber 400 - Brighter for projector */
+                accent: '#d97706',  /* Amber 600 - Darker gold for depth */
+                field: '#064e3b',   /* Emerald 900 - Field gradient base */
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar for webkit */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #064e3b; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #10b981; 
+        border-radius: 4px;
+      }
+      body {
+        background-color: #022c22;
+        color: white;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.25",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
